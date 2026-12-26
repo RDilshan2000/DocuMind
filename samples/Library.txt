@@ -1,0 +1,5 @@
+The library opens at 9 am and closes at 5 pm on weekdays.
+Students can borrow up to four books for two weeks.
+Study rooms can be reserved through the student portal.
+The library is open from 9:00 AM to 5:00 PM on weekdays.
+Students can borrow four books for two weeks

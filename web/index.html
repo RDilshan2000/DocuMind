@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocuMind · Document chat</title>
+<link rel="stylesheet" href="/web/style.css">
+<body>
+<aside>
+  <h2><b>◫</b> DocuMind</h2>
+  <label for="mode">SEARCH MODE</label>
+  <select id="mode"><option>Quick search</option><option>Local AI · Ollama</option></select>
+  <small id="hint">Find exact passages by keyword.</small>
+  <label for="files">DOCUMENTS</label>
+  <input type="file" id="files" multiple accept=".pdf,.txt,.docx" hidden>
+  <button id="upload">＋ Add documents</button>
+  <small>PDF, DOCX, TXT · 5 MB per file</small>
+  <button id="demo">Try sample documents</button>
+  <p id="count"></p><div id="list"></div>
+  <small>Loading a new collection replaces the current chat.</small>
+</aside>
+<main>
+  <header><strong id="title">Document chat</strong><div><button id="save">Export</button> <button id="clear">Clear chat</button></div></header>
+  <section id="chat" aria-live="polite">
+    <div id="intro">
+      <div class="symbol">◫</div>
+      <h1>Ask your documents</h1>
+      <p id="tip">Add a file or try the sample collection to get started.</p>
+      <div id="examples" hidden>
+        <button>How many days of annual leave do I get?</button>
+        <button>When does the library open?</button>
+      </div>
+    </div>
+    <div id="messages"></div>
+  </section>
+  <footer>
+    <small id="status" role="status"></small>
+    <form><input id="question" placeholder="Ask a question…" aria-label="Question" maxlength="500" required>
+    <button id="send" disabled aria-label="Send">↑</button></form>
+    <small>Processed locally on this computer · Check the source before relying on an answer.</small>
+  </footer>
+</main>
+<script src="/web/chat.js"></script>
+</body></html>

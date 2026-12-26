@@ -1,0 +1,42 @@
+* {box-sizing:border-box}
+body {margin:0; display:flex; background:#fafbf9; color:#193835; font:15px/1.55 "Segoe UI",sans-serif}
+aside {width:290px; background:#eef3ef; padding:25px; height:100dvh; overflow:auto; border-right:1px solid #dae4df}
+h2 {margin:0 0 42px; letter-spacing:-1px}
+b,.symbol,#send {background:#11695b; color:white; border-radius:12px; padding:4px 10px}
+label {display:block; margin:30px 0 10px; font-size:11px; letter-spacing:1.6px; font-weight:bold}
+button,select,input {font:inherit; color:inherit}
+button,select {cursor:pointer; border:1px solid #d3e0da; border-radius:10px; background:white; padding:9px 14px}
+button:hover {background:#e0f3e8}
+button:disabled {opacity:.5; cursor:default}
+aside button,select {width:100%}
+small {display:block; color:#59746d; margin:10px 0; font-size:13px}
+#upload {background:#11695b; color:white}
+#demo,header button {background:transparent; font-size:14px}
+#count {font-size:13px; font-weight:bold; margin-top:30px}
+#list div {overflow-wrap:anywhere; padding:9px 0; border-bottom:1px solid #d9e3df}
+main {flex:1; min-width:0; height:100dvh; display:flex; flex-direction:column}
+header {display:flex; align-items:center; justify-content:space-between; padding:16px 5%; border-bottom:1px solid #e2e8e5}
+section {overflow:auto; flex:1; padding:30px 6%}
+#intro {text-align:center; margin:8vh auto 0}
+.symbol {font-size:36px; display:inline-block; transform:rotate(-7deg)}
+h1 {font:normal clamp(32px,4vw,50px) Georgia; letter-spacing:-1.6px; margin:22px 0 0}
+#tip {color:#60756f}
+#examples button {display:block; margin:10px auto; width:min(100%,410px)}
+footer,#messages {width:min(90%,750px); margin:auto; overflow-wrap:anywhere}
+footer {text-align:center; padding:10px 0}
+form {display:flex; padding:9px; border:1px solid #cbd9d3; border-radius:18px; background:white; box-shadow:0 6px 22px #18382f0a}
+input {flex:1; min-width:0; padding:10px; border:0}
+#send {width:46px; font-size:23px}
+#status {color:#995121}
+.user {background:#dff1e8; padding:12px 18px; border-radius:18px 18px 3px 18px; width:fit-content; margin:15px 0 24px auto}
+article {margin-bottom:36px; white-space:pre-wrap}
+summary {cursor:pointer; color:#11695b; font-size:14px; margin:10px 0}
+details p {border-left:3px solid #88bdad; padding-left:12px; font-size:14px}
+article button {font-size:12px; padding:4px 10px; margin-right:6px}
+@media(max-width:700px){
+ body {display:block}
+ aside {width:100%; height:auto; padding:14px}
+ h2,label {margin:4px 0}
+ main {height:85dvh}
+ #intro {margin-top:0}
+}

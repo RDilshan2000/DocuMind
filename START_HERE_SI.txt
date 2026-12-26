@@ -1,0 +1,36 @@
+DocuMind  |  මුලින්ම මෙතැනින් පටන් ගන්න
+
+1. ZIP ගොනුව මත right-click කර Extract All තෝරන්න.
+2. එළියට ගත් DocuMind folder එක ඇතුළේ Start.bat දෙවරක් click කරන්න.
+   මුල් වතාවේ packages ගන්න internet ඕන. කළු window එක වහන්න එපා.
+3. Browser එක ඇරුණේ නැත්නම් http://127.0.0.1:8765 වෙත යන්න.
+4. Quick search තෝරා Try sample documents ඔබන්න.
+5. How many days of annual leave do I get? තෝරන්න.
+   14 days කියන වාක්‍යය සහ Handbook.txt · Line 1 ලැබිය යුතුයි.
+6. පොත් කීයක් ලබාගත හැකිද? කියලා අහන්න. පිළිතුර පොත් හතරයි.
+7. තමන්ගේ PDF, DOCX, TXT එකක් හෝ කිහිපයක් එකවර Add documents වලින් තෝරන්න.
+   එකම භාෂාවෙන් ගොනුවේ ඇති වචන යොදා ප්‍රශ්න අහන්න.
+   අලුත් ගොනු දාන්න කලින් chat එක ඕන නම් Export ඔබන්න.
+8. අවසන් වුණාම කළු window එකේ Ctrl+C ඔබන්න.
+
+Quick search එක අදාළ පාඨය උපුටා දක්වනවා. ඒක ප්‍රශ්නයට උත්තරයක්ද කියලා බලන්න.
+Local AI එකෙන් තමන්ගේ වචනවලින් උත්තර ලියනවා. වැරදි වෙන්න පුළුවන්.
+
+Local AI අවශ්‍ය නම් පමණක්
+https://ollama.com/download වෙතින් Windows සඳහා Ollama install කර විවෘත කරන්න.
+PowerShell එකේ මේ commands දෙක වෙන වෙනම run කරන්න. GB කිහිපයක download එකක් තියෙනවා.
+
+ollama pull bge-m3
+ollama pull qwen2.5:1.5b
+
+ඊළඟට DocuMind එකේ Local AI තෝරලා ආයෙත් documents load කරන්න.
+CPU එකේ කාලයක් ගත වෙන්න පුළුවන්. අමාරු නම් Quick search තෝරා ආයෙත් ගොනු load කරන්න.
+API key එකක් හෝ ගෙවීමක් ඕන නැහැ.
+
+දෝෂයක් ආවොත්
+PowerShell එක DocuMind folder එකේ විවෘත කර පහත commands එකින් එක run කරන්න.
+වෙනම පරිසරයක් හදන නිසා කලින් තිබුණු Python packages වෙනස් වෙන්නේ නැහැ.
+
+py -3.13 -m venv .venv313
+.\.venv313\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv313\Scripts\python.exe launch.py
